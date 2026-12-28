@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "zeul_skate:item/skateboard_motorized"
+  }
+}

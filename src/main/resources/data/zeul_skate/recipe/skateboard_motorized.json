@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    " B ",
+    " R "
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "B": {
+      "item": "zeul_skate:skateboard_zeul"
+    }
+  },
+  "result": {
+    "id": "zeul_skate:skateboard_motorized",
+    "count": 1
+  }
+}

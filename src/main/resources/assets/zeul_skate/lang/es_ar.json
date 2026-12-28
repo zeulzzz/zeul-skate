@@ -1,0 +1,18 @@
+{
+  "itemGroup.zeul_skate.main": "ZEUL Skate",
+  "entity.zeul_skate.skateboard": "Skateboard",
+  "item.zeul_skate.skateboard_zeul": "Skate ZEUL (Negro Azul/Violeta)",
+  "item.zeul_skate.skateboard_hawk_skull": "Skate Tony Hawk Skull",
+  "item.zeul_skate.skateboard_hawk_falcon": "Skate Tony Hawk Falcon",
+  "item.zeul_skate.skateboard_hawk_powell": "Skate Tony Hawk Classic '80s",
+  "item.zeul_skate.skateboard_hawk_pro_gold": "Skate Tony Hawk 900 Gold",
+  "item.zeul_skate.skateboard_motorized": "Skate a Motor (Automático)",
+  "tooltip.zeul_skate.zeul": "Tabla negra edición ZEUL pintada en azul y violeta",
+  "tooltip.zeul_skate.hawk_skull": "Diseño clásico Skull inspirado en Tony Hawk",
+  "tooltip.zeul_skate.hawk_falcon": "Diseño Falcon azul y dorado inspirado en Tony Hawk",
+  "tooltip.zeul_skate.hawk_powell": "Edición retro '80s inspirada en Tony Hawk",
+  "tooltip.zeul_skate.hawk_pro_gold": "Edición 900 negra y dorada con mayor impulso",
+  "tooltip.zeul_skate.motorized": "Tabla eléctrica con batería integrada",
+  "tooltip.zeul_skate.controls_hint": "W: Empujar | S: Frenar | Espacio: Ollie",
+  "tooltip.zeul_skate.motorized_hint": "Anda sola al subirse | S: Frenar | Espacio: Ollie"
+}

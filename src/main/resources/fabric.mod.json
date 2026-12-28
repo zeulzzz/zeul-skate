@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "zeul_skate",
+  "version": "${version}",
+  "name": "ZEUL Skate",
+  "description": "Mod de skateboarding para Fabric 1.21.1: empuje realista, ollies al saltar, tabla negra ZEUL (azul y violeta), ediciones inspiradas en Tony Hawk y skate a motor automático.",
+  "authors": [
+    "ZEUL"
+  ],
+  "license": "MIT",
+  "icon": "assets/zeul_skate/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zeul.skate.ZeulSkateMod"
+    ],
+    "client": [
+      "com.zeul.skate.client.ZeulSkateClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": ">=0.116.0+1.21.1"
+  }
+}
