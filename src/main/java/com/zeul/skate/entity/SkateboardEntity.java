@@ -51,10 +51,15 @@ public class SkateboardEntity extends Entity {
     public float wheelSpin;
     public float prevWheelSpin;
 
-    public SkateboardEntity(EntityType<? extends SkateboardEntity> type, World world) {
+        public SkateboardEntity(EntityType<? extends SkateboardEntity> type, World world) {
         super(type, world);
-        this.setStepHeight(1.0F);
     }
+
+    @Override
+    public float getStepHeight() {
+        return 1.0F;
+    }
+
 
     @Override
     protected void initDataTracker(DataTracker.Builder builder) {
